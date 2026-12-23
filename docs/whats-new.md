@@ -1,4 +1,4 @@
-# What's New · 2026-12-22
+# What's New · 2026-12-23
 
 > 数据源：GitHub API（远程），**仅公开仓库**　✅=已写过草稿　🚀=可写
 
@@ -29,4 +29,4 @@
 - 🚀 **2origin** `185447b` chore(deploy): re-trigger deployment (quota check)
 
 ---
-_由 refresh-notes.mjs 生成 · 2026-12-22 · 写稿规则见 AGENTS.md_
+_由 refresh-notes.mjs 生成 · 2026-12-23 · 写稿规则见 AGENTS.md_
